@@ -1,0 +1,51 @@
+post_id,title,subreddit,score,num_comments,author,collected_at
+47616361,Google releases Gemma 4 open models,other,1733,456,jeffmcjunkin,2026-04-04 13:26:34
+47616242,Decisions that eroded trust in Azure – by a former Azure Core engineer,other,1192,598,axelriet,2026-04-04 13:26:54
+47625952,Show HN: I built a frontpage for personal blogs,entertainment,704,179,ramkarthikk,2026-04-04 13:26:11
+47631118,Artemis II crew take “spectacular” image of Earth,other,701,252,andsoitis,2026-04-04 13:24:40
+47624645,Show HN: Apfel – The free AI already on your Mac,technology,669,140,franze,2026-04-04 13:26:28
+47633396,Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw,technology,590,499,firloop,2026-04-04 13:24:37
+47628326,F-15E jet shot down over Iran,other,464,1041,tjwds,2026-04-04 13:25:36
+47629433,iNaturalist,other,400,106,bookofjoe,2026-04-04 13:24:46
+47633947,The FAA’s flight restriction for drones is an attempt to criminalize filming ICE,entertainment,362,108,detaro,2026-04-04 13:25:44
+47628608,OpenClaw privilege escalation vulnerability,other,347,182,kykeonaut,2026-04-04 13:24:51
+47618223,We replaced RAG with a virtual filesystem for our AI documentation assistant,technology,285,114,denssumesh,2026-04-04 13:25:16
+47634690,Delve removed from Y Combinator,other,250,151,carabiner,2026-04-04 13:24:48
+47621792,Post Mortem: axios NPM supply chain compromise,technology,237,106,Kyro38,2026-04-04 13:25:13
+47624811,SSH certificates: the better SSH experience,other,237,103,jandeboevrie,2026-04-04 13:26:08
+47632503,"Iran strikes leave Amazon availability zones ""hard down"" in Bahrain and Dubai",technology,187,82,upofadown,2026-04-04 13:26:25
+47630109,Firm boosts H.264 streaming license fees from $100k up to staggering $4.5M,other,162,63,MaximilianEmel,2026-04-04 13:26:57
+47586885,What changes when you turn a Linux box into a router,other,156,41,0o_MrPatrick_o0,2026-04-04 13:25:00
+47629116,Go on Embedded Systems and WebAssembly,other,151,18,uticus,2026-04-04 13:25:23
+47635056,Gold overtakes U.S. Treasuries as the largest foreign reserve asset,other,149,85,lxm,2026-04-04 13:25:03
+47627527,Build your own Dial-up ISP with a Raspberry Pi,other,141,29,arjunbajaj,2026-04-04 13:25:39
+47630893,Age verification on Systemd and Flatpak,other,113,94,londonanon,2026-04-04 13:26:02
+47629903,Why are we still using Markdown?,other,108,174,veqq,2026-04-04 13:25:50
+47633157,Fake Fans,other,101,20,performative,2026-04-04 13:25:41
+47630576,"How to make a sliding, self-locking, and predator-proof chicken coop door (2020)",other,101,45,uticus,2026-04-04 13:25:29
+47585469,Herbie: Automatically improve imprecise floating point formulas,other,99,13,summarity,2026-04-04 13:24:54
+47632750,Show HN: TinyOS – A minimalist RTOS for Cortex-M written in C,entertainment,96,38,hpscript,2026-04-04 13:26:31
+47624804,Category Theory Illustrated – Types,other,95,16,boris_m,2026-04-04 13:26:45
+47579818,What we learned building 100 API integrations with OpenCode,technology,94,21,rguldener,2026-04-04 13:27:00
+47633131,"Run Linux containers on Android, no root required",technology,93,31,politelemon,2026-04-04 13:24:57
+47626462,Big-Endian Testing with QEMU,other,88,97,jandeboevrie,2026-04-04 13:25:32
+47622616,The Technocracy Movement of the 1930s,technology,88,78,lazydogbrownfox,2026-04-04 13:25:19
+47633116,The house is a work of art: Frank Lloyd Wright,other,81,32,midnightfish,2026-04-04 13:25:06
+47582792,Linux Running in a PDF (2025),other,80,21,matthewsinclair,2026-04-04 13:26:51
+47597159,Improving my focus by giving up my big monitor,other,71,87,Fudgel,2026-04-04 13:25:10
+47630592,Async Python Is Secretly Deterministic,other,70,29,KraftyOne,2026-04-04 13:26:37
+47635033,Show HN: Travel Hacking Toolkit – Points search and trip planning with AI,technology,61,28,borski,2026-04-04 13:25:26
+47626598,Show HN: ctx – an Agentic Development Environment (ADE),entertainment,40,51,luca-ctx,2026-04-04 13:26:42
+47630136,Update on the eBay Scam,other,39,36,speckx,2026-04-04 13:27:03
+47633640,How to Write Unmaintainable Code (1999),technology,39,10,downbad_,2026-04-04 13:26:19
+47591707,Bourbon waste could provide next-gen supercapacitor components,other,31,15,prabal97,2026-04-04 13:25:53
+47633855,Claude Code Found a Linux Vulnerability Hidden for 23 Years,technology,30,13,eichin,2026-04-04 13:26:14
+47636435,Emotion concepts and their function in a large language model,other,26,7,dnw,2026-04-04 13:24:43
+47587339,DCJ11Hack+ – DEC PDP/11 based homebrew computer,technology,25,0,zdw,2026-04-04 13:26:48
+47580271,South Polar Times,other,24,1,Thevet,2026-04-04 13:25:56
+47583391,Windows++: C++ Application Framework for Windows by Paul DiLascia,other,15,5,teleforce,2026-04-04 13:26:22
+47636203,"Scientists are working on ""everything vaccines""",other,14,6,andsoitis,2026-04-04 13:26:05
+47635929,Naming rights to street auctioned in San Francisco,other,12,6,18nleung,2026-04-04 13:26:16
+47602598,An experimental guide to Answer Engine Optimization,other,8,3,rosslh,2026-04-04 13:26:39
+47609492,50 years measuring the cleanest air,technology,6,0,defrost,2026-04-04 13:25:59
+47632460,Charge Robotics (YC S21) Is Hiring Software and Hardware Engineers,technology,1,0,banks_h,2026-04-04 13:25:47

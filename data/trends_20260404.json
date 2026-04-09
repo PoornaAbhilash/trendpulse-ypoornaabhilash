@@ -1,0 +1,452 @@
+[
+    {
+        "post_id": 47633396,
+        "title": "Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw",
+        "subreddit": "technology",
+        "score": 590,
+        "num_comments": 499,
+        "author": "firloop",
+        "collected_at": "2026-04-04 13:24:37"
+    },
+    {
+        "post_id": 47631118,
+        "title": "Artemis II crew take \u201cspectacular\u201d image of Earth",
+        "subreddit": "other",
+        "score": 701,
+        "num_comments": 252,
+        "author": "andsoitis",
+        "collected_at": "2026-04-04 13:24:40"
+    },
+    {
+        "post_id": 47636435,
+        "title": "Emotion concepts and their function in a large language model",
+        "subreddit": "other",
+        "score": 26,
+        "num_comments": 7,
+        "author": "dnw",
+        "collected_at": "2026-04-04 13:24:43"
+    },
+    {
+        "post_id": 47629433,
+        "title": "iNaturalist",
+        "subreddit": "other",
+        "score": 400,
+        "num_comments": 106,
+        "author": "bookofjoe",
+        "collected_at": "2026-04-04 13:24:46"
+    },
+    {
+        "post_id": 47634690,
+        "title": "Delve removed from Y Combinator",
+        "subreddit": "other",
+        "score": 250,
+        "num_comments": 151,
+        "author": "carabiner",
+        "collected_at": "2026-04-04 13:24:48"
+    },
+    {
+        "post_id": 47628608,
+        "title": "OpenClaw privilege escalation vulnerability",
+        "subreddit": "other",
+        "score": 347,
+        "num_comments": 182,
+        "author": "kykeonaut",
+        "collected_at": "2026-04-04 13:24:51"
+    },
+    {
+        "post_id": 47585469,
+        "title": "Herbie: Automatically improve imprecise floating point formulas",
+        "subreddit": "other",
+        "score": 99,
+        "num_comments": 13,
+        "author": "summarity",
+        "collected_at": "2026-04-04 13:24:54"
+    },
+    {
+        "post_id": 47633131,
+        "title": "Run Linux containers on Android, no root required",
+        "subreddit": "technology",
+        "score": 93,
+        "num_comments": 31,
+        "author": "politelemon",
+        "collected_at": "2026-04-04 13:24:57"
+    },
+    {
+        "post_id": 47586885,
+        "title": "What changes when you turn a Linux box into a router",
+        "subreddit": "other",
+        "score": 156,
+        "num_comments": 41,
+        "author": "0o_MrPatrick_o0",
+        "collected_at": "2026-04-04 13:25:00"
+    },
+    {
+        "post_id": 47635056,
+        "title": "Gold overtakes U.S. Treasuries as the largest foreign reserve asset",
+        "subreddit": "other",
+        "score": 149,
+        "num_comments": 85,
+        "author": "lxm",
+        "collected_at": "2026-04-04 13:25:03"
+    },
+    {
+        "post_id": 47633116,
+        "title": "The house is a work of art: Frank Lloyd Wright",
+        "subreddit": "other",
+        "score": 81,
+        "num_comments": 32,
+        "author": "midnightfish",
+        "collected_at": "2026-04-04 13:25:06"
+    },
+    {
+        "post_id": 47597159,
+        "title": "Improving my focus by giving up my big monitor",
+        "subreddit": "other",
+        "score": 71,
+        "num_comments": 87,
+        "author": "Fudgel",
+        "collected_at": "2026-04-04 13:25:10"
+    },
+    {
+        "post_id": 47621792,
+        "title": "Post Mortem: axios NPM supply chain compromise",
+        "subreddit": "technology",
+        "score": 237,
+        "num_comments": 106,
+        "author": "Kyro38",
+        "collected_at": "2026-04-04 13:25:13"
+    },
+    {
+        "post_id": 47618223,
+        "title": "We replaced RAG with a virtual filesystem for our AI documentation assistant",
+        "subreddit": "technology",
+        "score": 285,
+        "num_comments": 114,
+        "author": "denssumesh",
+        "collected_at": "2026-04-04 13:25:16"
+    },
+    {
+        "post_id": 47622616,
+        "title": "The Technocracy Movement of the 1930s",
+        "subreddit": "technology",
+        "score": 88,
+        "num_comments": 78,
+        "author": "lazydogbrownfox",
+        "collected_at": "2026-04-04 13:25:19"
+    },
+    {
+        "post_id": 47629116,
+        "title": "Go on Embedded Systems and WebAssembly",
+        "subreddit": "other",
+        "score": 151,
+        "num_comments": 18,
+        "author": "uticus",
+        "collected_at": "2026-04-04 13:25:23"
+    },
+    {
+        "post_id": 47635033,
+        "title": "Show HN: Travel Hacking Toolkit \u2013 Points search and trip planning with AI",
+        "subreddit": "technology",
+        "score": 61,
+        "num_comments": 28,
+        "author": "borski",
+        "collected_at": "2026-04-04 13:25:26"
+    },
+    {
+        "post_id": 47630576,
+        "title": "How to make a sliding, self-locking, and predator-proof chicken coop door (2020)",
+        "subreddit": "other",
+        "score": 101,
+        "num_comments": 45,
+        "author": "uticus",
+        "collected_at": "2026-04-04 13:25:29"
+    },
+    {
+        "post_id": 47626462,
+        "title": "Big-Endian Testing with QEMU",
+        "subreddit": "other",
+        "score": 88,
+        "num_comments": 97,
+        "author": "jandeboevrie",
+        "collected_at": "2026-04-04 13:25:32"
+    },
+    {
+        "post_id": 47628326,
+        "title": "F-15E jet shot down over Iran",
+        "subreddit": "other",
+        "score": 464,
+        "num_comments": 1041,
+        "author": "tjwds",
+        "collected_at": "2026-04-04 13:25:36"
+    },
+    {
+        "post_id": 47627527,
+        "title": "Build your own Dial-up ISP with a Raspberry Pi",
+        "subreddit": "other",
+        "score": 141,
+        "num_comments": 29,
+        "author": "arjunbajaj",
+        "collected_at": "2026-04-04 13:25:39"
+    },
+    {
+        "post_id": 47633157,
+        "title": "Fake Fans",
+        "subreddit": "other",
+        "score": 101,
+        "num_comments": 20,
+        "author": "performative",
+        "collected_at": "2026-04-04 13:25:41"
+    },
+    {
+        "post_id": 47633947,
+        "title": "The FAA\u2019s flight restriction for drones is an attempt to criminalize filming ICE",
+        "subreddit": "entertainment",
+        "score": 362,
+        "num_comments": 108,
+        "author": "detaro",
+        "collected_at": "2026-04-04 13:25:44"
+    },
+    {
+        "post_id": 47632460,
+        "title": "Charge Robotics (YC S21) Is Hiring Software and Hardware Engineers",
+        "subreddit": "technology",
+        "score": 1,
+        "num_comments": 0,
+        "author": "banks_h",
+        "collected_at": "2026-04-04 13:25:47"
+    },
+    {
+        "post_id": 47629903,
+        "title": "Why are we still using Markdown?",
+        "subreddit": "other",
+        "score": 108,
+        "num_comments": 174,
+        "author": "veqq",
+        "collected_at": "2026-04-04 13:25:50"
+    },
+    {
+        "post_id": 47591707,
+        "title": "Bourbon waste could provide next-gen supercapacitor components",
+        "subreddit": "other",
+        "score": 31,
+        "num_comments": 15,
+        "author": "prabal97",
+        "collected_at": "2026-04-04 13:25:53"
+    },
+    {
+        "post_id": 47580271,
+        "title": "South Polar Times",
+        "subreddit": "other",
+        "score": 24,
+        "num_comments": 1,
+        "author": "Thevet",
+        "collected_at": "2026-04-04 13:25:56"
+    },
+    {
+        "post_id": 47609492,
+        "title": "50 years measuring the cleanest air",
+        "subreddit": "technology",
+        "score": 6,
+        "num_comments": 0,
+        "author": "defrost",
+        "collected_at": "2026-04-04 13:25:59"
+    },
+    {
+        "post_id": 47630893,
+        "title": "Age verification on Systemd and Flatpak",
+        "subreddit": "other",
+        "score": 113,
+        "num_comments": 94,
+        "author": "londonanon",
+        "collected_at": "2026-04-04 13:26:02"
+    },
+    {
+        "post_id": 47636203,
+        "title": "Scientists are working on \"everything vaccines\"",
+        "subreddit": "other",
+        "score": 14,
+        "num_comments": 6,
+        "author": "andsoitis",
+        "collected_at": "2026-04-04 13:26:05"
+    },
+    {
+        "post_id": 47624811,
+        "title": "SSH certificates: the better SSH experience",
+        "subreddit": "other",
+        "score": 237,
+        "num_comments": 103,
+        "author": "jandeboevrie",
+        "collected_at": "2026-04-04 13:26:08"
+    },
+    {
+        "post_id": 47625952,
+        "title": "Show HN: I built a frontpage for personal blogs",
+        "subreddit": "entertainment",
+        "score": 704,
+        "num_comments": 179,
+        "author": "ramkarthikk",
+        "collected_at": "2026-04-04 13:26:11"
+    },
+    {
+        "post_id": 47633855,
+        "title": "Claude Code Found a Linux Vulnerability Hidden for 23 Years",
+        "subreddit": "technology",
+        "score": 30,
+        "num_comments": 13,
+        "author": "eichin",
+        "collected_at": "2026-04-04 13:26:14"
+    },
+    {
+        "post_id": 47635929,
+        "title": "Naming rights to street auctioned in San Francisco",
+        "subreddit": "other",
+        "score": 12,
+        "num_comments": 6,
+        "author": "18nleung",
+        "collected_at": "2026-04-04 13:26:16"
+    },
+    {
+        "post_id": 47633640,
+        "title": "How to Write Unmaintainable Code (1999)",
+        "subreddit": "technology",
+        "score": 39,
+        "num_comments": 10,
+        "author": "downbad_",
+        "collected_at": "2026-04-04 13:26:19"
+    },
+    {
+        "post_id": 47583391,
+        "title": "Windows++: C++ Application Framework for Windows by Paul DiLascia",
+        "subreddit": "other",
+        "score": 15,
+        "num_comments": 5,
+        "author": "teleforce",
+        "collected_at": "2026-04-04 13:26:22"
+    },
+    {
+        "post_id": 47632503,
+        "title": "Iran strikes leave Amazon availability zones \"hard down\" in Bahrain and Dubai",
+        "subreddit": "technology",
+        "score": 187,
+        "num_comments": 82,
+        "author": "upofadown",
+        "collected_at": "2026-04-04 13:26:25"
+    },
+    {
+        "post_id": 47624645,
+        "title": "Show HN: Apfel \u2013 The free AI already on your Mac",
+        "subreddit": "technology",
+        "score": 669,
+        "num_comments": 140,
+        "author": "franze",
+        "collected_at": "2026-04-04 13:26:28"
+    },
+    {
+        "post_id": 47632750,
+        "title": "Show HN: TinyOS \u2013 A minimalist RTOS for Cortex-M written in C",
+        "subreddit": "entertainment",
+        "score": 96,
+        "num_comments": 38,
+        "author": "hpscript",
+        "collected_at": "2026-04-04 13:26:31"
+    },
+    {
+        "post_id": 47616361,
+        "title": "Google releases Gemma 4 open models",
+        "subreddit": "other",
+        "score": 1733,
+        "num_comments": 456,
+        "author": "jeffmcjunkin",
+        "collected_at": "2026-04-04 13:26:34"
+    },
+    {
+        "post_id": 47630592,
+        "title": "Async Python Is Secretly Deterministic",
+        "subreddit": "other",
+        "score": 70,
+        "num_comments": 29,
+        "author": "KraftyOne",
+        "collected_at": "2026-04-04 13:26:37"
+    },
+    {
+        "post_id": 47602598,
+        "title": "An experimental guide to Answer Engine Optimization",
+        "subreddit": "other",
+        "score": 8,
+        "num_comments": 3,
+        "author": "rosslh",
+        "collected_at": "2026-04-04 13:26:39"
+    },
+    {
+        "post_id": 47626598,
+        "title": "Show HN: ctx \u2013 an Agentic Development Environment (ADE)",
+        "subreddit": "entertainment",
+        "score": 40,
+        "num_comments": 51,
+        "author": "luca-ctx",
+        "collected_at": "2026-04-04 13:26:42"
+    },
+    {
+        "post_id": 47624804,
+        "title": "Category Theory Illustrated \u2013 Types",
+        "subreddit": "other",
+        "score": 95,
+        "num_comments": 16,
+        "author": "boris_m",
+        "collected_at": "2026-04-04 13:26:45"
+    },
+    {
+        "post_id": 47587339,
+        "title": "DCJ11Hack+ \u2013 DEC PDP/11 based homebrew computer",
+        "subreddit": "technology",
+        "score": 25,
+        "num_comments": 0,
+        "author": "zdw",
+        "collected_at": "2026-04-04 13:26:48"
+    },
+    {
+        "post_id": 47582792,
+        "title": "Linux Running in a PDF (2025)",
+        "subreddit": "other",
+        "score": 80,
+        "num_comments": 21,
+        "author": "matthewsinclair",
+        "collected_at": "2026-04-04 13:26:51"
+    },
+    {
+        "post_id": 47616242,
+        "title": "Decisions that eroded trust in Azure \u2013 by a former Azure Core engineer",
+        "subreddit": "other",
+        "score": 1192,
+        "num_comments": 598,
+        "author": "axelriet",
+        "collected_at": "2026-04-04 13:26:54"
+    },
+    {
+        "post_id": 47630109,
+        "title": "Firm boosts H.264 streaming license fees from $100k up to staggering $4.5M",
+        "subreddit": "other",
+        "score": 162,
+        "num_comments": 63,
+        "author": "MaximilianEmel",
+        "collected_at": "2026-04-04 13:26:57"
+    },
+    {
+        "post_id": 47579818,
+        "title": "What we learned building 100 API integrations with OpenCode",
+        "subreddit": "technology",
+        "score": 94,
+        "num_comments": 21,
+        "author": "rguldener",
+        "collected_at": "2026-04-04 13:27:00"
+    },
+    {
+        "post_id": 47630136,
+        "title": "Update on the eBay Scam",
+        "subreddit": "other",
+        "score": 39,
+        "num_comments": 36,
+        "author": "speckx",
+        "collected_at": "2026-04-04 13:27:03"
+    }
+]
